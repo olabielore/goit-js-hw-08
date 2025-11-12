@@ -1,11 +1,15 @@
+body, ul {
+    margin: 0;
+    padding: 0;
+}
+
 .gallery {
     display: flex;
     flex-wrap: wrap;
     gap: 24px;
     list-style: none;
     line-height:0;
-    padding: 16px 140px;
-    margin: 0;
+    padding: 24px 156px;
 }
 
 .gallery-item {
