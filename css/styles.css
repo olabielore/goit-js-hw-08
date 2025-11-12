@@ -1,0 +1,22 @@
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    list-style: none;
+    line-height:0;
+    padding: 16px 140px;
+    margin: 0;
+}
+
+.gallery-item {
+
+}
+
+.gallery-link {
+
+}
+
+.gallery-image {
+    width: 360px;
+    height: 200px;
+}
